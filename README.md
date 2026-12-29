@@ -202,9 +202,10 @@ My professional experience spans **SAP ABAP Development, Identity Governance & A
   </a>
 </p>
 
+<h3 align="center">⭐ Thanks for visiting my profile!</h3>
+
 <p align="center">
-### ⭐ Thanks for visiting my profile!
-**Let's connect, collaborate and build something meaningful.**
+  <strong>Let's connect, collaborate and build something meaningful.</strong>
 </p>
 
 <!-- Proudly created and customized by Dipankar Karmakar --> 
