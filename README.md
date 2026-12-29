@@ -165,12 +165,12 @@ My professional experience spans **SAP ABAP Development, Identity Governance & A
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=zander99900&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub Stats"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=zander99900&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=zander99900&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zander99900&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages"/>
+<img width="45%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zander99900&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages"/>
 </p>
 
 ---
@@ -178,7 +178,7 @@ My professional experience spans **SAP ABAP Development, Identity Governance & A
 ## 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=zander99900&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
+<img src="https://gitshine.com/trophy?username=zander99900&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="GitHub Trophies"/>
 </p>
 
 ---
@@ -194,13 +194,12 @@ My professional experience spans **SAP ABAP Development, Identity Governance & A
 ## 🔝 Top Contributed Repository
 
 <p align="center">
-<img src="https://github-contributor-stats.vercel.app/api?username=zander99900&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top Contributed Repositories"/>
-</p>
-
----
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=zander99900&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
+  <a href="https://github.com/zander99900?tab=repositories">
+    <img src="https://img.shields.io/badge/View-All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repositories"/>
+  </a>
+  <a href="https://github.com/zander99900?tab=overview">
+    <img src="https://img.shields.io/badge/View-Contributions-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="View Contributions"/>
+  </a>
 </p>
 
 <p align="center">
